@@ -1,0 +1,7 @@
+.nav-link{
+    color: gray !important;
+}
+
+.nav-link.active{
+    color: white !important;
+}
